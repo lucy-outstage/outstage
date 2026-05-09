@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
+
+  --color-ink: #0a0a0a;
+  --color-ink-soft: #1a1a1a;
+  --color-graphite: #404045;
+  --color-slate: #5a5a63;
+  --color-mute: #8a8a93;
+  --color-line: #e5e5ea;
+  --color-line-soft: #efeff2;
+  --color-paper: #fafafa;
+  --color-cream: #f7f7f5;
+  --color-accent: #635bff;
+  --color-accent-soft: #ebeafd;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: #ffffff;
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+}
+
+/* Subtle fade-in for sections — minimal, on-brand motion */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rise {
+  animation: rise 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.rise-delay-1 { animation-delay: 0.05s; }
+.rise-delay-2 { animation-delay: 0.1s; }
+.rise-delay-3 { animation-delay: 0.15s; }
+.rise-delay-4 { animation-delay: 0.2s; }
+
+/* Hairline divider used across editorial sections */
+.hairline {
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    var(--color-line) 20%,
+    var(--color-line) 80%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+/* Soft section gradient — used sparingly for hero / CTA backgrounds */
+.gradient-soft {
+  background:
+    radial-gradient(80% 50% at 50% 0%, rgba(99, 91, 255, 0.06) 0%, transparent 60%),
+    radial-gradient(60% 40% at 90% 10%, rgba(99, 91, 255, 0.04) 0%, transparent 60%);
+}
