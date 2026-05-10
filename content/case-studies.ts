@@ -22,7 +22,12 @@ export type CaseStudy = {
   workTypes: WorkType[];
   category: Category;
   acquiredBy?: string;
+  parentCompany?: string;
   affiliation?: string;
+  location?: string;
+  founded?: string;
+  teamSize?: string;
+  marketPosition?: string;
   engagementType: string;
   oneLineChallenge: string;
   description: string;
@@ -104,29 +109,31 @@ export const caseStudies: CaseStudy[] = [
     ],
     category: "Infrastructure & Payments GTM",
     acquiredBy: "Mastercard",
-    engagementType: "Long-term GTM partnership",
+    location: "Manchester, UK",
+    teamSize: "~40 → 250+ during tenure",
+    engagementType: "Enterprise ecosystem GTM",
     oneLineChallenge:
-      "Scale a virtual card infrastructure across global banking and corporate travel ecosystems.",
+      "Commercialise an invisible infrastructure product across a fragmented banking and travel ecosystem.",
     description:
-      "Supported one of the world's leading virtual card infrastructures during rapid global ecosystem expansion across banking and corporate travel.",
+      "Scaled virtual card infrastructure across banks, TMCs, and global travel ecosystems through repeatable white-label GTM systems — supporting growth from ~40 to 250+ employees and the lead-up to acquisition by Mastercard.",
     context:
-      "Conferma operates the rails behind virtual card payments for many of the world's largest issuers and travel management companies. As the business approached its acquisition by Mastercard, it needed to scale a repeatable, white-label GTM system across an expanding partner ecosystem — without losing the precision required by enterprise banking partners.",
+      "At a time when corporate travel payments were rapidly digitising, Conferma was scaling virtual card infrastructure across banks, TMCs, and global travel ecosystems.",
     audience:
-      "Issuer banks, travel management companies, corporate travel buyers, payments teams inside global enterprises.",
+      "Global banks, card issuers, payment schemes, TMCs, CFOs, enterprise finance teams, and corporate travel leaders.",
     challenge:
-      "A complex, infrastructure-led product needed to land cleanly with two very different audiences — bank issuers and travel buyers — across dozens of markets, partners, and Visa-led launches. Existing GTM was bespoke per partner, slow to replicate, and hard to scale.",
+      "The business needed to commercialise an invisible infrastructure product inside a highly fragmented B2B2B ecosystem where banks, travel companies, and enterprise buyers all needed different positioning, education, and activation strategies.",
     methodology: [
-      "Built repeatable, white-label GTM systems usable across global issuer-bank ecosystems.",
-      "Structured co-branded launch playbooks tied to Visa and Mastercard programmes.",
-      "Designed sales enablement, positioning, and educational assets for issuer activation.",
-      "Developed thought leadership programmes to support category education and partner pull-through.",
-      "Operationalised a ~$3M GTM ecosystem activation around Visa launches.",
+      "Built repeatable ecosystem GTM systems across partner launches and white-label product activation.",
+      "Designed sales enablement, co-branded GTM, and banking enablement playbooks.",
+      "Led thought leadership, PR, and event programmes targeting issuer and TMC audiences.",
+      "Created reusable launch structures later deployed across major global banking partnerships.",
+      "Operationalised partner onboarding and ecosystem education at scale.",
     ],
     metrics: [
       { value: "30 → 60", label: "Banking partners scaled" },
-      { value: "100 → 400", label: "TMC partner growth" },
+      { value: "100 → 400", label: "TMC relationships" },
       { value: "$3M", label: "GTM ecosystem activation" },
-      { value: "Global", label: "White-label GTM rollout" },
+      { value: "Acquired", label: "By Mastercard" },
     ],
     focusAreas: [
       "Partner launches",
@@ -142,7 +149,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "visa-commercial-pay",
     company: "Visa Commercial Pay",
-    industry: "Enterprise Payments",
+    industry: "Global Payments Infrastructure",
     industries: ["Payments", "Fintech"],
     workTypes: [
       "GTM Foundations",
@@ -150,28 +157,33 @@ export const caseStudies: CaseStudy[] = [
       "Thought Leadership",
     ],
     category: "Infrastructure & Payments GTM",
-    affiliation: "Embedded launch leadership via Conferma infrastructure",
+    location: "San Francisco, USA",
+    teamSize: "34,000+ globally",
+    marketPosition: "One of the world's largest payment networks",
+    affiliation: "Embedded GTM leadership via Conferma infrastructure",
     engagementType: "Embedded GTM leadership",
     oneLineChallenge:
-      "Operationalise the global rollout of Visa Commercial Pay across issuer banks.",
+      "Operationalise and commercialise a new virtual payments category across a global issuer-bank ecosystem.",
     description:
-      "Worked as a dedicated GTM resource supporting rollout of Visa Commercial Pay powered by Conferma infrastructure.",
+      "Embedded GTM leadership for the launch of Visa Commercial Pay — Visa's global virtual payments suite (Travel, Mobile, B2B), powered operationally by Conferma technology.",
     context:
-      "Visa Commercial Pay is the rebrand and consolidation of Visa's enterprise virtual payments offering, powered by Conferma. Issuer banks across multiple regions needed to be enabled to launch, sell, and explain the proposition to their corporate customers.",
+      "Through the strategic partnership between Visa and Conferma, Visa launched the Visa Commercial Pay portfolio — a global virtual payments infrastructure suite spanning Visa Commercial Pay Travel, Mobile, and B2B. The initiative became one of Visa's major pushes into modern virtual commercial payments.",
     audience:
-      "Issuer banks, Visa regional teams, corporate customers of issuing banks.",
+      "Issuer banks, enterprise finance teams, CFO organisations, corporate travel programmes, procurement teams, payment product leaders, and commercial banking divisions.",
     challenge:
-      "A category-defining product needed coherent positioning, training, and launch materials that would work across many issuer banks — each with its own brand voice, regional nuance, and sales motion.",
+      "Visa needed to operationalise an entirely new virtual payments category across a complex issuer-bank ecosystem where most institutions still lacked positioning clarity, product education, GTM readiness, sales enablement, and virtual card adoption frameworks. The challenge was not only launching the technology — but enabling issuer banks globally to understand, position, sell, and operationalise virtual commercial payments inside their own ecosystems.",
     methodology: [
-      "Built launch systems for banking ecosystems across multiple regions.",
-      "Created positioning, messaging, training, and GTM assets for issuer enablement.",
-      "Helped operationalise Visa's commercial virtual payments rollout end to end.",
-      "Aligned launch materials between Visa, Conferma, and partner banks.",
+      "Acted as embedded GTM and launch resource across positioning, messaging, and issuer-bank enablement.",
+      "Built partner launch structures, segmentation, sales enablement, and co-branded GTM assets.",
+      "Created launch playbooks, product education, and enterprise commercial narratives.",
+      "Transformed Conferma's infrastructure positioning into Visa-branded enterprise products deployable across issuer-bank ecosystems globally.",
+      "Trained sales organisations, supported bank activation, and structured ecosystem rollout strategies.",
     ],
     metrics: [
-      { value: "Global", label: "Issuer-bank enablement" },
-      { value: "Multi-region", label: "Launch systems built" },
-      { value: "End-to-end", label: "GTM asset coverage" },
+      { value: "Global", label: "Issuer-bank rollout" },
+      { value: "$3M", label: "Ecosystem activation managed" },
+      { value: "20 → 90+", label: "Conferma issuer relationships" },
+      { value: "Multi-product", label: "Travel · Mobile · B2B" },
     ],
     focusAreas: [
       "Issuer enablement",
@@ -195,28 +207,33 @@ export const caseStudies: CaseStudy[] = [
       "Employee Advocacy",
     ],
     category: "Infrastructure & Payments GTM",
+    location: "Vienna, Austria",
+    teamSize: "~700 → 1,400 → 700 during period",
+    marketPosition: "Multi-billion euro fintech",
     affiliation: "Bitpanda Technology Solutions (BTS)",
-    engagementType: "GTM repositioning + ecosystem enablement",
+    engagementType: "Fractional / strategic GTM support",
     oneLineChallenge:
-      "Reposition a crypto brand into a regulated digital assets infrastructure provider for banks.",
+      "Reposition crypto narratives into regulated digital assets infrastructure for banks and fintechs.",
     description:
-      "Supported Bitpanda Technology Solutions during the crypto downturn and enterprise infrastructure expansion phase.",
+      "Fractional GTM support during one of the most volatile periods in crypto markets — repositioning Bitpanda Technology Solutions as regulated white-label digital assets infrastructure for banks, neobanks, and fintechs.",
     context:
-      "During the post-2022 crypto downturn, Bitpanda's B2B arm needed to evolve from a crypto-flavoured story toward a regulated, enterprise-grade digital assets infrastructure narrative — one that would resonate with banks and fintechs, not retail traders.",
+      "During one of the most volatile periods in crypto markets, Bitpanda Technology Solutions was positioning itself as regulated digital assets infrastructure for banks and fintechs.",
     audience:
-      "Tier-1 and challenger banks, regulated fintechs, treasury and digital asset teams inside European financial institutions.",
+      "Banks, neobanks, fintechs, wealth platforms, product teams, innovation leaders, and regulated financial institutions.",
     challenge:
-      "The market read 'crypto' before it read 'infrastructure'. The team needed a credibility-first GTM narrative for banking buyers, while continuing to support active enterprise partners through the downturn.",
+      "The company needed to move away from speculative crypto narratives and convince regulated financial institutions that digital assets infrastructure could become a credible long-term banking product category.",
     methodology: [
-      "Repositioned BTS from 'crypto' toward regulated digital assets infrastructure.",
-      "Supported partner enablement with N26, Lydia, and Plum.",
-      "Expanded GTM narratives beyond retail crypto into enterprise infrastructure.",
-      "Built executive-led thought leadership systems for category education.",
+      "Applied ecosystem GTM frameworks across white-label banking enablement and partner activation.",
+      "Built executive positioning and thought leadership programmes for institutional audiences.",
+      "Developed LinkedIn-led GTM and fintech ecosystem storytelling.",
+      "Reframed 'crypto' into broader digital assets infrastructure for regulated buyers.",
+      "Supported enterprise sales with market education and category-level narratives.",
     ],
     metrics: [
-      { value: "Repositioned", label: "From crypto to regulated infra" },
+      { value: "Repositioned", label: "Crypto → regulated infra" },
       { value: "N26 · Lydia · Plum", label: "Partner enablement supported" },
-      { value: "Executive-led", label: "Thought leadership built" },
+      { value: "Executive-led", label: "Thought leadership programme" },
+      { value: "Multi-asset", label: "Narrative expansion" },
     ],
     focusAreas: [
       "Infrastructure positioning",
@@ -231,7 +248,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "vonage-ericsson",
     company: "Vonage / Ericsson",
-    industry: "Telecom Infrastructure & AI Enablement",
+    industry: "CPaaS, Telecom APIs & AI Infrastructure",
     industries: ["Telecom", "AI"],
     workTypes: [
       "AI Enablement",
@@ -240,26 +257,31 @@ export const caseStudies: CaseStudy[] = [
       "Event-Led GTM",
     ],
     category: "Enterprise & AI Enablement",
-    engagementType: "Enterprise outbound + AI GTM enablement",
+    parentCompany: "Ericsson",
+    teamSize: "300+ sellers supported",
+    marketPosition: "Acquired by Ericsson for ~$6.2B",
+    engagementType: "Fractional GTM & enablement advisory",
     oneLineChallenge:
-      "Modernise enterprise outbound and seller visibility across a 300+ seller organisation.",
+      "Modernise enterprise outbound, AI workflows, and seller visibility across a 300+ seller organisation.",
     description:
-      "Supporting enterprise outbound, AI-enabled GTM systems, and seller positioning across a 300+ seller organisation.",
+      "Fractional GTM and enablement advisory across Vonage's enterprise sales organisation following its acquisition by Ericsson — repositioning beyond commoditised CPaaS into Network APIs, AI enablement, and telecom-powered enterprise infrastructure.",
     context:
-      "Vonage, part of Ericsson, sells into enterprise communications, network APIs, and AI-driven customer engagement. With a global seller base, the GTM motion needed to absorb AI tooling, account-based outbound, and a more visible seller presence on LinkedIn — without overwhelming reps.",
+      "Following its acquisition by Ericsson, Vonage began repositioning itself beyond commoditised CPaaS into Network APIs, AI enablement, verification, and telecom-powered enterprise infrastructure.",
     audience:
-      "Enterprise buyers across CX, customer engagement, communications APIs, and emerging network-AI use cases.",
+      "Enterprise IT leaders, CX leaders, telecom operators, security teams, product leaders, developers, customer engagement teams, and digital transformation buyers.",
     challenge:
-      "Hundreds of sellers, fragmented outbound, no consistent visibility on LinkedIn, and an emerging need to bring AI-assisted research and prospecting workflows into daily seller habits.",
+      "The organisation needed to simplify an increasingly broad and technically complex solution set across a large enterprise sales environment where sellers struggled with positioning consistency, segmentation discipline, and modern outbound execution.",
     methodology: [
-      "Introduced AI-assisted outbound and research workflows across enterprise sellers.",
-      "Supported seller positioning across enterprise segments and verticals.",
-      "Activated LinkedIn visibility systems for the seller organisation.",
-      "Enabled SKO Barcelona visibility activation for 300+ employees.",
+      "Built and coached enterprise outbound systems and segmentation frameworks.",
+      "Activated LinkedIn-led GTM and seller positioning across enterprise verticals.",
+      "Implemented AI-assisted sales enablement using Glean integrated across Salesforce, Gong, Snowflake, and BI systems.",
+      "Ran workshop facilitation, account-based targeting playbooks, and sales research routines.",
+      "Operationalised AI workflows across daily seller habits.",
     ],
     metrics: [
-      { value: "300+", label: "Sellers activated" },
+      { value: "300+", label: "Sellers supported" },
       { value: "AI-assisted", label: "Outbound + research workflows" },
+      { value: "Glean", label: "Integrated across SFDC · Gong · Snowflake" },
       { value: "SKO Barcelona", label: "Org-wide visibility activation" },
     ],
     focusAreas: [
@@ -276,7 +298,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "hotelhub",
     company: "HotelHub",
-    industry: "Corporate Travel Infrastructure",
+    industry: "Corporate Hotel Distribution Infrastructure",
     industries: ["Travel Tech", "SaaS"],
     workTypes: [
       "GTM Foundations",
@@ -286,27 +308,29 @@ export const caseStudies: CaseStudy[] = [
     ],
     category: "Startup GTM Foundations",
     acquiredBy: "S4BT",
-    engagementType: "Ecosystem positioning + outbound system",
+    location: "London, UK",
+    engagementType: "Fractional GTM & PR advisory",
     oneLineChallenge:
-      "Build pipeline and ecosystem visibility inside the global corporate travel market ahead of acquisition.",
+      "Make a hotel distribution infrastructure commercially understandable to TMCs and corporate travel buyers.",
     description:
-      "Supported ecosystem positioning and GTM visibility inside the global corporate travel market.",
+      "Fractional GTM and PR advisory inside the corporate hotel booking and distribution ecosystem — connecting hotel content providers, TMCs, OBTs, and business travellers in the lead-up to acquisition by S4BT.",
     context:
-      "HotelHub sits inside the corporate travel infrastructure stack — a tightly networked, relationship-led market where the right meetings and the right narrative compound. The business needed both pipeline and visibility ahead of a strategic acquisition.",
+      "HotelHub operates within the corporate hotel booking and distribution ecosystem, connecting hotel content providers, TMCs, OBTs, and business travellers.",
     audience:
-      "Travel management companies, hotel programme managers, corporate travel buyers, and ecosystem partners.",
+      "TMCs, corporate travel leaders, OBT providers, hotel distribution teams, procurement teams, and travel operations leaders.",
     challenge:
-      "A category-leading product with limited share of voice in trade media and an inconsistent outbound motion. Pipeline depended on relationships that weren't being systematically captured.",
+      "The business needed stronger market visibility and clearer positioning inside a fragmented hotel distribution ecosystem where many buyers still did not fully understand the operational and commercial value of modern hotel aggregation infrastructure.",
     methodology: [
-      "Built outbound systems generating 12+ strategic meetings per month.",
-      "Secured 50+ trade and travel media placements.",
-      "Structured GTM and messaging foundations across the team.",
-      "Supported positioning during the acquisition period.",
+      "Built outbound strategy and TMC ecosystem mapping.",
+      "Ran PR distribution and industry positioning across business travel and trade media.",
+      "Designed relationship-led GTM and content strategy for corporate travel audiences.",
+      "Structured sales enablement and market education materials.",
+      "Helped the business become commercially understandable inside the travel ecosystem.",
     ],
     metrics: [
       { value: "12+", label: "Strategic meetings / month" },
       { value: "50+", label: "Trade & travel media placements" },
-      { value: "Acquired", label: "GTM support through acquisition" },
+      { value: "Acquired", label: "By S4BT" },
     ],
     focusAreas: [
       "Ecosystem mapping",
@@ -332,7 +356,7 @@ export const caseStudies: CaseStudy[] = [
     oneLineChallenge:
       "Stand up a repeatable outbound motion and turn the team into a visible market presence.",
     description:
-      "Supported outbound structure, employee advocacy, and operational GTM systems.",
+      "Supported outbound structure, employee advocacy, and operational GTM systems for a Körber-linked workforce engagement venture.",
     context:
       "vaibe is a workforce engagement SaaS venture connected to Körber. With a small but ambitious GTM team, it needed an outbound system that produced reliable meetings each month, plus a presence on LinkedIn that matched the quality of the product.",
     audience:
@@ -361,26 +385,28 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "kiin",
     company: "Kiin",
-    industry: "Team-Led LinkedIn GTM",
+    industry: "LinkedIn Ads & B2B GTM Systems",
     industries: ["SaaS"],
     workTypes: ["Employee Advocacy", "GTM Foundations", "Thought Leadership"],
     category: "LinkedIn & Employee Advocacy",
+    location: "Portugal",
     engagementType: "Team-wide LinkedIn GTM system",
     oneLineChallenge:
       "Convert founder-led visibility into team-wide inbound demand generation.",
     description:
-      "Helping transform founder-led visibility into team-wide inbound demand generation.",
+      "A specialist GTM agency combining LinkedIn ads, founder content, and signal-based outbound. We helped Kiin operationalise founder-led visibility into a scalable, team-wide LinkedIn GTM system.",
     context:
-      "Kiin's growth had been founder-led — a single visible voice driving inbound. The team wanted to scale the engine by turning every team member into a credible, consistent voice in the market, without diluting the founder narrative.",
+      "Kiin rapidly established itself as a modern LinkedIn-led GTM agency focused on helping sales-led B2B SaaS companies generate pipeline through founder visibility, signal-based outbound, and full-funnel LinkedIn advertising systems.",
     audience:
-      "Operators and founders in B2B who buy through LinkedIn and trust people, not company pages.",
+      "B2B SaaS founders, demand generation leaders, growth and revenue teams, and venture-backed sales-led SaaS companies.",
     challenge:
-      "Concentrating inbound demand on a single founder creates a ceiling. The team needed a repeatable system for team-wide visibility that produced predictable monthly inbound per profile.",
+      "The agency wanted to evolve beyond founder-led visibility and operationalise a scalable GTM system where the entire team could become visible LinkedIn operators capable of generating inbound demand individually rather than relying on a single personal brand.",
     methodology: [
-      "Structured LinkedIn positioning systems for the full agency team.",
-      "Built frameworks targeting ~4 inbound leads per profile per month.",
-      "Codified content cadences, voice, and positioning per team member.",
-      "Supported scaling from 0 → 20 clients in year one.",
+      "Structured personal positioning systems across the full agency team.",
+      "Built ICP-focused thought leadership and LinkedIn content systems per profile.",
+      "Optimised profiles for inbound conversion and ran founder-to-team positioning transfer.",
+      "Designed inbound/outbound signal generation routines and network expansion playbooks.",
+      "Codified relationship-led GTM as a repeatable team-wide system.",
     ],
     metrics: [
       { value: "~4", label: "Inbound leads / profile / month" },
@@ -403,26 +429,27 @@ export const caseStudies: CaseStudy[] = [
     workTypes: ["Thought Leadership", "GTM Foundations"],
     category: "Infrastructure & Payments GTM",
     acquiredBy: "Ripple",
-    engagementType: "Institutional thought leadership programme",
+    location: "Switzerland",
+    engagementType: "Advisory & thought leadership support",
     oneLineChallenge:
       "Build category education for institutional stablecoins and digital asset custody ahead of acquisition.",
     description:
-      "Built institutional thought leadership and category education around stablecoins and digital asset custody.",
+      "Built institutional thought leadership and category education around stablecoins, custody, and digital asset infrastructure during the period leading up to acquisition by Ripple.",
     context:
-      "Metaco operated at the institutional end of digital asset infrastructure — custody, tokenisation, and stablecoin rails for tier-1 banks. The acquisition by Ripple required a credible, sustained executive narrative to support the category, not just the company.",
+      "As institutional adoption of digital assets accelerated, Metaco was positioning itself as one of the leading institutional custody infrastructure providers globally, during the period leading up to its acquisition by Ripple.",
     audience:
-      "Tier-1 banks, custodians, central banks, regulators, and institutional digital asset teams.",
+      "Banks, institutional investors, custody providers, digital asset infrastructure teams, enterprise finance leaders, and crypto-native financial institutions.",
     challenge:
-      "Institutional buyers don't move on hype — they move on category understanding. Metaco needed a thought leadership engine that translated highly technical infrastructure into an institutional narrative.",
+      "The business needed stronger executive positioning and category education around stablecoins, institutional custody, and enterprise-grade digital asset infrastructure for banking and institutional audiences.",
     methodology: [
-      "Built a stablecoin thought leadership library spanning regulation, custody, and rails.",
-      "Ghostwrote 15+ institutional infrastructure articles for executive bylines.",
-      "Supported category positioning ahead of acquisition by Ripple.",
-      "Aligned executive narratives with banking and regulatory framing.",
+      "Built a stablecoin-focused executive thought leadership library.",
+      "Ghostwrote 15+ long-form institutional infrastructure articles.",
+      "Translated highly technical blockchain infrastructure into commercially understandable narratives.",
+      "Supported executive positioning and category education through the Ripple acquisition.",
     ],
     metrics: [
       { value: "15+", label: "Institutional articles ghostwritten" },
-      { value: "Acquired", label: "Category support through Ripple deal" },
+      { value: "Acquired", label: "By Ripple" },
       { value: "Stablecoin-led", label: "Thought leadership library" },
     ],
     focusAreas: [
@@ -433,41 +460,363 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
+    slug: "credissimo",
+    company: "Credissimo",
+    industry: "Consumer Lending Fintech",
+    industries: ["Fintech"],
+    workTypes: ["GTM Foundations", "Outbound Systems"],
+    category: "Startup GTM Foundations",
+    location: "Sofia, Bulgaria",
+    founded: "2007",
+    teamSize: "~5 employees at time",
+    engagementType: "Advisory / early-stage GTM support",
+    oneLineChallenge:
+      "Prove that consumers would adopt online-first lending in a market still dominated by physical branches.",
+    description:
+      "Early-stage GTM support for one of Bulgaria's first fully digital consumer lending platforms — building the foundational marketing systems that scaled the business toward 100,000+ loan applications.",
+    context:
+      "At a time when digital lending was still emerging in Eastern Europe, Credissimo was building one of Bulgaria's earliest fully digital lending platforms.",
+    audience:
+      "Underbanked consumers, digitally native borrowers, and consumers rejected by traditional banks.",
+    challenge:
+      "The company needed to prove that consumers would trust and adopt online-first lending in a market still heavily reliant on physical branches and offline financial services.",
+    methodology: [
+      "Built foundational experimentation systems across landing pages, paid acquisition, and SEO.",
+      "Designed conversion-focused messaging and digital-first positioning.",
+      "Partnered closely with leadership to establish the company's first scalable marketing framework.",
+      "Created repeatable patterns later inherited by the growing internal team.",
+    ],
+    metrics: [
+      { value: "100,000+", label: "Loan applications scaled toward" },
+      { value: "~60% YoY", label: "Growth supported" },
+      { value: "Foundational", label: "Marketing frameworks built" },
+    ],
+    focusAreas: [
+      "Digital-first positioning",
+      "Paid acquisition",
+      "SEO",
+      "Conversion messaging",
+      "Marketing experimentation",
+      "Early-stage GTM frameworks",
+    ],
+  },
+  {
+    slug: "kintec",
+    company: "Kintec",
+    industry: "Cloud Accounting & Payroll SaaS",
+    industries: ["SaaS"],
+    workTypes: [
+      "GTM Foundations",
+      "Outbound Systems",
+      "Thought Leadership",
+    ],
+    category: "Startup GTM Foundations",
+    location: "Manchester, UK",
+    teamSize: "~10 employees at time",
+    marketPosition: "Founded by former Sage employees",
+    engagementType: "Hands-on GTM build",
+    oneLineChallenge:
+      "Translate a technical payroll product into a trusted, commercially understandable solution.",
+    description:
+      "Built end-to-end GTM foundations for a UK contractor payroll SaaS — taking the business from ~£300K to £1M+ ARR through positioning, CRM, sales enablement, and customer retention systems.",
+    context:
+      "As UK contractor payroll software was shifting from legacy systems toward cloud infrastructure, Kintec was modernising payroll and accounting operations for umbrella companies and accountants.",
+    audience:
+      "Umbrella companies, payroll operators, contractor accountants, and SME finance teams.",
+    challenge:
+      "The business needed its first structured GTM and marketing infrastructure capable of translating a highly technical product into a trusted, commercially understandable solution for a relationship-driven B2B market.",
+    methodology: [
+      "Built positioning and messaging frameworks across the full product line.",
+      "Implemented HubSpot CRM and rebuilt the website around the new narrative.",
+      "Designed sales enablement systems and customer focus group routines.",
+      "Layered in outbound support, event-led growth, and retention feedback loops.",
+      "Translated technical product features into commercially understandable customer value.",
+      "Supported board-level fundraising preparation.",
+    ],
+    metrics: [
+      { value: "£300K → £1M+", label: "ARR growth supported" },
+      { value: "First", label: "Repeatable GTM systems built" },
+      { value: "End-to-end", label: "Sales + retention frameworks" },
+    ],
+    focusAreas: [
+      "Positioning and messaging",
+      "HubSpot CRM",
+      "Website rebuild",
+      "Sales enablement",
+      "Customer retention",
+      "Event-led growth",
+      "Fundraising support",
+    ],
+  },
+  {
+    slug: "iwoca",
+    company: "iwoca",
+    industry: "SME Lending Fintech",
+    industries: ["Fintech"],
+    workTypes: ["Outbound Systems"],
+    category: "Startup GTM Foundations",
+    location: "London, UK",
+    engagementType: "Project-based outbound support",
+    oneLineChallenge:
+      "Generate qualified lending conversations in a competitive SME finance market.",
+    description:
+      "Project-based outbound support for one of Europe's leading SME lending fintechs — generating ~40 qualified meetings per month through trust-based, contextually relevant prospecting.",
+    context:
+      "iwoca became one of Europe's leading SME lending fintechs by providing faster and more flexible financing solutions for small businesses underserved by traditional banks.",
+    audience:
+      "SMB founders, SME operators, small business finance teams, retail and service businesses, and fast-growing SMEs.",
+    challenge:
+      "The business needed more consistent outbound acquisition systems capable of generating qualified lending conversations in a highly competitive SME finance market.",
+    methodology: [
+      "Built outbound systems around segmentation and trust-based messaging.",
+      "Designed financing pain-point targeting and cold outbound sequencing.",
+      "Layered in relationship-led prospecting and contextual outreach.",
+      "Prioritised timing, relevance, and commercial context over volume-led prospecting.",
+    ],
+    metrics: [
+      { value: "~40", label: "Qualified meetings / month" },
+      { value: "Trust-based", label: "Outbound framework" },
+      { value: "Refined", label: "From infrastructure markets" },
+    ],
+    focusAreas: [
+      "SME outbound",
+      "Segmentation",
+      "Trust-based messaging",
+      "Pain-point targeting",
+      "Relationship-led prospecting",
+    ],
+  },
+  {
+    slug: "mailchimp-intuit",
+    company: "Mailchimp / Intuit",
+    industry: "SMB Marketing Automation SaaS",
+    industries: ["SaaS"],
+    workTypes: ["GTM Foundations"],
+    category: "Startup GTM Foundations",
+    parentCompany: "Intuit",
+    engagementType: "Customer activation project support",
+    oneLineChallenge:
+      "Improve post-signup engagement and product activation across SMB customer cohorts.",
+    description:
+      "Customer activation and health workflow project for Mailchimp following its acquisition by Intuit — increasing active platform usage by ~50% across a managed cohort of 50+ SMB accounts.",
+    context:
+      "Following acquisition by Intuit, Mailchimp focused heavily on improving activation and long-term product usage across SMB customer cohorts.",
+    audience:
+      "SMB owners, ecommerce businesses, marketing teams, small business operators, and digital-first brands.",
+    challenge:
+      "The business needed stronger post-signup engagement and customer activation systems to improve retention and product adoption among SMB customers.",
+    methodology: [
+      "Built customer health checks and behavioural adoption tracking.",
+      "Ran activation analysis across SMB customer cohorts.",
+      "Designed retention support and structured onboarding workflows.",
+      "Identified adoption blockers impacting long-term platform usage.",
+    ],
+    metrics: [
+      { value: "50+", label: "SMB accounts managed" },
+      { value: "+50%", label: "Active platform usage" },
+      { value: "Behavioural", label: "Adoption tracking installed" },
+    ],
+    focusAreas: [
+      "Customer activation",
+      "Onboarding",
+      "Health workflows",
+      "Behavioural adoption",
+      "SMB retention",
+    ],
+  },
+  {
+    slug: "grapevine",
+    company: "Grapevine",
+    industry: "Conversational AI for Corporate Travel",
+    industries: ["AI", "Travel Tech"],
+    workTypes: [
+      "Outbound Systems",
+      "Thought Leadership",
+      "GTM Foundations",
+    ],
+    category: "Startup GTM Foundations",
+    engagementType: "Advisory support",
+    oneLineChallenge:
+      "Build founder-led, conversation-first outreach in a relationship-driven travel ecosystem.",
+    description:
+      "Advisory support for a conversational AI startup in corporate travel — turning podcast-style outreach and founder-led storytelling into a meeting engine that produced 10 strategic meetings in a single week.",
+    context:
+      "Grapevine operates within the corporate travel ecosystem, building conversational AI systems focused on improving hotel attachment and traveller engagement for TMCs.",
+    audience:
+      "TMCs, corporate travel leaders, hotel programme managers, business travellers, travel operations teams, and corporate booking teams.",
+    challenge:
+      "The business needed stronger founder-led outreach and relationship-building systems inside a conservative travel industry where trust and relationships still drive adoption.",
+    methodology: [
+      "Built podcast-style outreach systems anchored on founder positioning.",
+      "Designed conversation-led GTM and thought leadership routines.",
+      "Layered relationship-based prospecting into the outbound motion.",
+      "Shaped AI and hotel-attachment messaging for the TMC ecosystem.",
+    ],
+    metrics: [
+      { value: "10", label: "Meetings in a single week" },
+      { value: "Founder-led", label: "GTM positioning" },
+      { value: "Conversation-first", label: "Outreach system" },
+    ],
+    focusAreas: [
+      "Founder positioning",
+      "Podcast-style outreach",
+      "Conversation-led GTM",
+      "Relationship prospecting",
+      "AI ecosystem narratives",
+    ],
+  },
+  {
+    slug: "outrun",
+    company: "Outrun",
+    industry: "Stablecoin & Financial Infrastructure Advisory",
+    industries: ["Fintech", "Digital Assets"],
+    workTypes: ["GTM Foundations", "Thought Leadership"],
+    category: "Startup GTM Foundations",
+    engagementType: "Advisory support",
+    oneLineChallenge:
+      "Make stablecoin and digital payments narratives commercially understandable to enterprise buyers.",
+    description:
+      "Advisory support for a stablecoin and digital infrastructure firm — applying proven fintech ecosystem GTM systems to early-stage digital asset advisory.",
+    context:
+      "Outrun focuses on strategic advisory around stablecoins, digital payments infrastructure, and the evolution of modern financial systems.",
+    audience:
+      "Fintech founders, payments leaders, digital asset operators, financial infrastructure startups, stablecoin ecosystem participants, and banking innovation teams.",
+    challenge:
+      "The business needed clearer positioning, stronger market education, and more commercially understandable narratives within a rapidly evolving infrastructure category.",
+    methodology: [
+      "Applied infrastructure GTM systems across positioning and market education.",
+      "Built fintech storytelling and commercial narrative frameworks.",
+      "Translated complex stablecoin and digital payments infrastructure into enterprise-ready language.",
+      "Codified strategic GTM frameworks for an early-stage advisory motion.",
+    ],
+    metrics: [
+      { value: "Early-stage", label: "Positioning frameworks shaped" },
+      { value: "Stablecoin-led", label: "Commercial narratives" },
+      { value: "Cross-applied", label: "From fintech ecosystem GTM" },
+    ],
+    focusAreas: [
+      "Positioning",
+      "Market education",
+      "Fintech storytelling",
+      "Commercial narratives",
+      "Strategic GTM frameworks",
+    ],
+  },
+  {
+    slug: "untile",
+    company: "Untile",
+    industry: "Technology & AI",
+    industries: ["AI", "Telecom"],
+    workTypes: ["Event-Led GTM", "Employee Advocacy"],
+    category: "Event-Led GTM Activations",
+    engagementType: "Event-led LinkedIn positioning at MWC Barcelona",
+    oneLineChallenge:
+      "Capture business development activity at MWC into long-tail visibility assets.",
+    description:
+      "Event-led LinkedIn visibility programme during Mobile World Congress — capturing strategic meetings, executive moments, and ecosystem presence in real time for the business development team.",
+    context:
+      "Untile attended Mobile World Congress with a busy meetings schedule across enterprise buyers and telecom leaders, but needed a structured way to convert that activity into ongoing visibility.",
+    audience:
+      "Enterprise buyers, telecom leaders, innovation teams, product leaders, and strategic partners.",
+    challenge:
+      "Untile wanted to maximise visibility and relationship-building opportunities during MWC by capturing its business development activity, key meetings, and ecosystem presence in real time — without disrupting the team's actual sales schedule.",
+    methodology: [
+      "Captured live content, executive photography, and real-time meeting moments.",
+      "Produced LinkedIn-ready event content and relationship-focused storytelling.",
+      "Built account-based visibility around strategic conversations.",
+      "Helped the team appear active, credible, and commercially relevant within the MWC ecosystem.",
+    ],
+    metrics: [
+      { value: "MWC", label: "On-site activation" },
+      { value: "Real-time", label: "Strategic meeting capture" },
+      { value: "Account-based", label: "Visibility coverage" },
+    ],
+    focusAreas: [
+      "Event-led visibility",
+      "Live content capture",
+      "Executive photography",
+      "LinkedIn amplification",
+      "Account-based storytelling",
+    ],
+  },
+  {
+    slug: "getvocal-ai",
+    company: "GetVocal AI",
+    industry: "AI & Voice Technology",
+    industries: ["AI", "Telecom"],
+    workTypes: ["Event-Led GTM", "Employee Advocacy", "Thought Leadership"],
+    category: "Event-Led GTM Activations",
+    engagementType: "Event-led founder & GTM visibility at MWC Barcelona",
+    oneLineChallenge:
+      "Turn MWC activity into long-tail founder visibility and enterprise credibility.",
+    description:
+      "Event-led visibility programme at Mobile World Congress — amplifying founders, GTM team, and strategic enterprise meetings into reusable LinkedIn content and relationship-building assets.",
+    context:
+      "GetVocal AI attended MWC with an enterprise sales motion focused on telecom operators and AI decision-makers, and wanted to compound that on-site activity into ongoing GTM visibility.",
+    audience:
+      "Enterprise buyers, telecom operators, AI decision-makers, product teams, and strategic partners.",
+    challenge:
+      "GetVocal AI wanted to strengthen visibility and commercial credibility during MWC by showcasing its founders, GTM team, and strategic meetings with enterprise accounts.",
+    methodology: [
+      "Ran executive photography and live content capture across the week.",
+      "Produced LinkedIn-ready storytelling around key account visibility.",
+      "Built relationship-led event positioning and founder-led GTM amplification.",
+      "Turned conference activity into long-tail LinkedIn visibility and outbound content.",
+    ],
+    metrics: [
+      { value: "Multi-day", label: "On-site amplification" },
+      { value: "Founder + GTM", label: "Visibility coverage" },
+      { value: "Reusable", label: "Event-led content assets" },
+    ],
+    focusAreas: [
+      "Founder-led GTM",
+      "Executive photography",
+      "Live content capture",
+      "Account visibility",
+      "Event-led LinkedIn",
+    ],
+  },
+  {
     slug: "web-summit",
     company: "Web Summit",
     industry: "Founder Visibility & Ecosystem Amplification",
     industries: ["SaaS", "AI", "Fintech"],
     workTypes: ["Event-Led GTM", "Employee Advocacy", "Thought Leadership"],
     category: "Event-Led GTM Activations",
-    engagementType: "Multi-company event-led GTM programme",
+    location: "Lisbon, Portugal",
+    engagementType: "Multi-company event-led GTM activation",
     oneLineChallenge:
       "Turn a week of conference activity into months of GTM compounding for 20+ companies.",
     description:
-      "Supported 20+ companies with founder visibility, LinkedIn amplification, executive photography, event-led GTM, relationship storytelling, and strategic meeting visibility.",
+      "Multi-company event-led GTM activation across Web Summit — turning event attendance into long-tail visibility, relationship acceleration, ecosystem positioning, and post-event pipeline momentum for 20+ companies including Oracle, Vercel, Atlassian, Amplemarket, SendPulse, Make, and others.",
     context:
-      "Web Summit attracts thousands of founders, operators, and buyers — but most companies leave with photos, not pipeline. Outstage operates an on-the-ground GTM activation programme that turns the event into an ecosystem play.",
+      "During Web Summit, many startups and scaleups struggled to fully capitalise on the enormous concentration of founders, investors, buyers, and ecosystem partners attending. Most companies were present physically — but lacked a structured visibility and amplification strategy capable of extending conversations beyond the conference floor.",
     audience:
-      "Founders and GTM leaders at growth-stage B2B technology companies attending Web Summit.",
+      "Founders, investors, enterprise buyers, strategic partners, media, GTM leaders, and product leaders. Participating companies included Oracle, Vercel, Atlassian, Amplemarket, SendPulse, Make, SoftBees, Orchestr, Delancia, Social.plus, Epidemic Sound, and Yatta.",
     challenge:
-      "Conferences are noisy and ephemeral. The default outcome is a few selfies and zero pipeline lift. Companies needed a system that captured strategic meetings, surfaced ecosystem positioning, and compounded into post-event momentum.",
+      "Transform event attendance into long-tail visibility, relationship acceleration, inbound trust, ecosystem positioning, and post-event pipeline momentum. Not 'event content' — but helping founders and GTM teams appear active, credible, connected, and commercially relevant during one of Europe's highest-signal technology events.",
     methodology: [
-      "Operated on-site visibility programmes across 20+ companies.",
-      "Captured executive photography, strategic meetings, and relationship moments.",
-      "Amplified founders and teams via LinkedIn during and after the event.",
-      "Built post-event narrative arcs that converted attendance into pipeline.",
+      "Built event-led GTM activation systems across founder visibility, employee advocacy, and ecosystem storytelling.",
+      "Operated live content creation and executive photography on-site across the full event.",
+      "Ran LinkedIn amplification and strategic meeting capture in real time.",
+      "Coached founders and GTM teams on visibility and positioning throughout the week.",
+      "Converted event participation into reusable post-event GTM assets and outbound material.",
     ],
     metrics: [
       { value: "20+", label: "Companies supported" },
-      { value: "Multi-day", label: "On-site GTM activation" },
+      { value: "Multi-day", label: "On-site activation" },
       { value: "Pipeline-linked", label: "Post-event amplification" },
+      { value: "Reusable", label: "GTM assets created" },
     ],
     focusAreas: [
       "Founder visibility",
+      "Employee advocacy",
       "LinkedIn amplification",
       "Executive photography",
-      "Event-led GTM",
-      "Relationship storytelling",
-      "Strategic meeting visibility",
+      "Strategic meeting capture",
+      "Account-based visibility",
+      "Conference-led outbound",
+      "Post-event nurture",
     ],
     featured: true,
   },
@@ -478,32 +827,37 @@ export const caseStudies: CaseStudy[] = [
     industries: ["Telecom", "AI"],
     workTypes: ["Event-Led GTM", "Employee Advocacy", "Thought Leadership"],
     category: "Event-Led GTM Activations",
-    engagementType: "Event-led GTM activation across telecom & AI",
+    location: "Barcelona, Spain",
+    engagementType: "Multi-company event-led GTM activation",
     oneLineChallenge:
       "Turn MWC Barcelona into compounding ecosystem visibility for telecom and AI companies.",
     description:
-      "Supported GTM visibility and ecosystem amplification at MWC Barcelona, including founder positioning, executive photography, strategic meeting capture, event-led LinkedIn amplification, and relationship visibility systems.",
+      "Multi-company GTM and visibility activation at Mobile World Congress — turning conference participation into strategic visibility, enterprise credibility, and account-based relationship amplification across companies including Stripe, Spendbase, GetVocal AI, Untile, and Teknasyon.",
     context:
-      "MWC is the world's most concentrated telecom and connectivity ecosystem moment. Outstage runs an on-the-ground GTM activation programme that turns the week into a structured ecosystem narrative — for sellers, founders, and partner teams.",
+      "During Mobile World Congress, founders, enterprise sales teams, and GTM leaders were operating inside one of the world's highest-density telecom and enterprise technology ecosystems. Most companies were attending — but lacked structured systems for turning strategic meetings, ecosystem interactions, and live conversations into long-tail visibility and relationship momentum.",
     audience:
-      "Telecom buyers, network and AI ecosystem partners, enterprise communications buyers, and operator teams.",
+      "Telecom operators, enterprise buyers, product leaders, innovation teams, strategic partners, investors, and GTM leaders. Participating companies included Stripe, Spendbase, GetVocal AI, Untile, Teknasyon, and Outstage.",
     challenge:
-      "MWC compresses an entire ecosystem into a few halls. The risk is high-quality meetings invisible to the rest of the market. The activation needed to make the work visible without making it loud.",
+      "Transform conference participation into strategic visibility, enterprise credibility, account-based relationship amplification, founder positioning, and post-event pipeline momentum. Not documenting the event — but helping companies appear active, connected, commercially relevant, and deeply integrated into the enterprise ecosystem surrounding MWC.",
     methodology: [
-      "Supported founder positioning and executive narratives across the week.",
-      "Captured executive photography and strategic meeting moments on-site.",
-      "Amplified key conversations via LinkedIn in real time.",
-      "Built relationship-visibility systems linking on-site work to post-event pipeline.",
+      "Built event-led GTM activation systems across founder visibility, executive photography, and live content capture.",
+      "Documented key account meetings and produced LinkedIn-ready visibility assets.",
+      "Ran real-time LinkedIn amplification anchored on strategic meetings and ecosystem moments.",
+      "Supported outbound trust-building through event-led positioning.",
+      "Turned conference participation into reusable GTM and relationship-building content.",
     ],
     metrics: [
       { value: "Multi-company", label: "Ecosystem activation" },
       { value: "On-site + LinkedIn", label: "Real-time amplification" },
-      { value: "Post-event", label: "Pipeline-linked storytelling" },
+      { value: "Account-based", label: "Storytelling coverage" },
+      { value: "Post-event", label: "Pipeline-linked content" },
     ],
     focusAreas: [
-      "Founder positioning",
+      "Founder visibility",
       "Executive photography",
+      "Live content capture",
       "Strategic meeting capture",
+      "Account-based storytelling",
       "Event-led LinkedIn amplification",
       "Relationship visibility systems",
     ],
@@ -522,7 +876,6 @@ export function getRelatedCaseStudies(
   const current = getCaseStudy(slug);
   if (!current) return [];
 
-  // Prefer same category, then overlap by industry, then anything else.
   const sameCategory = caseStudies.filter(
     (cs) => cs.slug !== slug && cs.category === current.category
   );

@@ -94,23 +94,44 @@ export default async function CaseStudyPage({
               <aside className="md:col-span-4">
                 <div className="rounded-2xl border border-line bg-white p-6">
                   <div className="text-[11px] font-medium uppercase tracking-[0.14em] text-mute">
-                    Engagement
+                    Company snapshot
                   </div>
                   <div className="mt-3 space-y-4 text-[14px]">
                     <SidePanelRow label="Industry" value={cs.industry} />
+                    {cs.location && (
+                      <SidePanelRow label="Location" value={cs.location} />
+                    )}
+                    {cs.founded && (
+                      <SidePanelRow label="Founded" value={cs.founded} />
+                    )}
+                    {cs.teamSize && (
+                      <SidePanelRow label="Team size" value={cs.teamSize} />
+                    )}
+                    {cs.marketPosition && (
+                      <SidePanelRow
+                        label="Market position"
+                        value={cs.marketPosition}
+                      />
+                    )}
+                    {cs.parentCompany && (
+                      <SidePanelRow
+                        label="Parent company"
+                        value={cs.parentCompany}
+                      />
+                    )}
+                    {cs.acquiredBy && (
+                      <SidePanelRow
+                        label="Acquired by"
+                        value={cs.acquiredBy}
+                      />
+                    )}
+                    {cs.affiliation && (
+                      <SidePanelRow label="Affiliation" value={cs.affiliation} />
+                    )}
                     <SidePanelRow
                       label="Engagement type"
                       value={cs.engagementType}
                     />
-                    {cs.affiliation && (
-                      <SidePanelRow label="Affiliation" value={cs.affiliation} />
-                    )}
-                    {cs.acquiredBy && (
-                      <SidePanelRow
-                        label="Acquisition context"
-                        value={`Acquired by ${cs.acquiredBy}`}
-                      />
-                    )}
                     <SidePanelRow label="Category" value={cs.category} />
                   </div>
                 </div>
