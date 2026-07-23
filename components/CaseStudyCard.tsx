@@ -14,14 +14,14 @@ export default function CaseStudyCard({ caseStudy, variant = "default" }: Props)
   return (
     <Link
       href={`/work/${slug}`}
-      className="group relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-graphite/30 hover:shadow-[0_1px_2px_rgba(10,10,10,0.04),0_12px_32px_rgba(10,10,10,0.06)]"
+      className="lift group relative flex h-full flex-col overflow-hidden rounded-[22px] border border-line bg-white p-7 hover:border-graphite/25 hover:shadow-[0_2px_8px_rgba(0,0,0,0.04),0_24px_50px_-24px_rgba(0,0,0,0.2)]"
     >
       <div className="flex items-start justify-between gap-4">
         <div>
-          <div className="text-[12px] font-medium uppercase tracking-[0.12em] text-mute">
+          <div className="text-[12px] font-semibold uppercase tracking-[0.12em] text-mute">
             {industry}
           </div>
-          <h3 className="mt-2 text-[20px] font-medium tracking-tight text-ink md:text-[22px]">
+          <h3 className="mt-2 text-[22px] font-semibold tracking-[-0.02em] text-ink">
             {company}
           </h3>
         </div>
@@ -32,15 +32,15 @@ export default function CaseStudyCard({ caseStudy, variant = "default" }: Props)
         )}
       </div>
 
-      <p className="mt-3 text-[14px] leading-relaxed text-slate">
+      <p className="mt-3 text-[15px] leading-relaxed text-slate">
         {oneLineChallenge}
       </p>
 
       {variant !== "compact" && metrics.length > 0 && (
-        <div className="mt-5 grid grid-cols-3 gap-2 border-t border-line-soft pt-5">
+        <div className="mt-6 grid grid-cols-3 gap-2 border-t border-line-soft pt-6">
           {metrics.slice(0, 3).map((m) => (
             <div key={m.label}>
-              <div className="text-[15px] font-medium leading-tight tracking-tight text-ink">
+              <div className="text-[17px] font-semibold leading-tight tracking-[-0.02em] text-ink">
                 {m.value}
               </div>
               <div className="mt-1 text-[11px] leading-tight text-mute">
@@ -59,10 +59,10 @@ export default function CaseStudyCard({ caseStudy, variant = "default" }: Props)
             </Tag>
           ))}
         </div>
-        <span className="text-[13px] font-medium text-graphite transition-colors group-hover:text-ink">
-          Read case study
-          <span className="ml-1 inline-block transition-transform group-hover:translate-x-0.5">
-            →
+        <span className="inline-flex items-center text-[13px] font-medium text-graphite transition-colors group-hover:text-ink">
+          Read
+          <span className="ml-0.5 transition-transform duration-200 group-hover:translate-x-1">
+            ›
           </span>
         </span>
       </div>
