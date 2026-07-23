@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 
 export default function Footer() {
   return (
-    <footer className="mt-32 border-t border-line bg-paper">
+    <footer className="border-t border-line bg-paper">
       <Container size="wide">
         <div className="grid gap-12 py-16 md:grid-cols-12">
           <div className="md:col-span-5">

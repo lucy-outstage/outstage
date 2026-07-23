@@ -37,6 +37,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={inter.variable}>
+      <head>
+        {/* If JS never runs, reveal content must still be visible. */}
+        <noscript>
+          <style>{`.reveal{opacity:1 !important;transform:none !important;}`}</style>
+        </noscript>
+      </head>
       <body className="bg-white text-ink antialiased">
         <Nav />
         <main>{children}</main>

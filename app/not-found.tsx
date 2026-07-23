@@ -5,13 +5,13 @@ export default function NotFound() {
   return (
     <section className="py-32 md:py-40">
       <Container size="narrow">
-        <div className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent">
+        <div className="text-[13px] font-semibold uppercase tracking-[0.12em] text-mute">
           404
         </div>
-        <h1 className="mt-4 text-[40px] font-medium leading-[1.05] tracking-[-0.02em] text-ink md:text-[48px]">
+        <h1 className="mt-4 text-balance text-[48px] font-semibold leading-[1.03] tracking-[-0.03em] text-ink md:text-[64px]">
           Page not found.
         </h1>
-        <p className="mt-5 text-[16px] leading-relaxed text-slate">
+        <p className="mt-6 text-[18px] leading-relaxed text-slate">
           The page you're looking for doesn't exist or has moved.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">

@@ -15,7 +15,7 @@ export default function Tag({
     <span
       className={cn(
         "inline-flex items-center rounded-full px-2.5 py-1 text-[11px] font-medium tracking-tight",
-        variant === "default" && "bg-cream text-graphite",
+        variant === "default" && "bg-paper text-graphite",
         variant === "muted" && "bg-line-soft text-slate",
         variant === "outline" && "border border-line text-graphite",
         className

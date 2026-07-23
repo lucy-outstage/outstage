@@ -1,41 +1,42 @@
 import Container from "./Container";
+import Reveal from "./Reveal";
 import { site } from "@/content/site";
 
 export default function CTA() {
   return (
-    <section className="relative overflow-hidden border-y border-line bg-paper py-24 md:py-32">
-      <div className="gradient-soft absolute inset-0" />
+    <section className="relative overflow-hidden bg-carbon py-28 text-white md:py-40">
+      <div aria-hidden className="gradient-glow-dark pointer-events-none absolute inset-0" />
       <Container size="wide" className="relative">
-        <div className="grid gap-10 md:grid-cols-12 md:items-end">
-          <div className="md:col-span-8">
-            <div className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent">
-              Building something complex?
-            </div>
-            <h2 className="mt-4 text-[36px] font-medium leading-[1.1] tracking-[-0.015em] text-ink md:text-[48px]">
-              Let's make it visible, trusted, and easier to buy.
-            </h2>
-            <p className="mt-5 max-w-2xl text-[16px] leading-relaxed text-slate md:text-[17px]">
-              We work with a small number of companies at any time. If you're
-              navigating ecosystem expansion, executive visibility, or
-              event-led GTM, the best place to start is a conversation.
-            </p>
+        <Reveal className="mx-auto max-w-3xl text-center">
+          <div className="text-[13px] font-semibold uppercase tracking-[0.14em] text-white/50">
+            Building something complex?
           </div>
-          <div className="flex flex-wrap gap-3 md:col-span-4 md:justify-end">
+          <h2 className="mt-5 text-balance text-[38px] font-semibold leading-[1.06] tracking-[-0.03em] text-white md:text-[60px]">
+            Let&apos;s make it visible, trusted, and easier to buy.
+          </h2>
+          <p className="mx-auto mt-6 max-w-2xl text-balance text-[18px] leading-relaxed text-white/60 md:text-[20px]">
+            We work with a small number of companies at any time. If you&apos;re
+            navigating ecosystem expansion, executive visibility, or event-led
+            GTM, the best place to start is a conversation.
+          </p>
+          <div className="mt-11 flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
             <a
               href={site.bookCallUrl}
-              className="inline-flex h-11 items-center rounded-full bg-ink px-5 text-[14px] font-medium text-white transition-colors hover:bg-ink-soft"
+              className="inline-flex h-12 items-center rounded-full bg-white px-7 text-[15px] font-medium text-ink transition-all duration-200 hover:bg-white/90 active:scale-[0.98]"
             >
               Book intro call
-              <span className="ml-1.5">→</span>
             </a>
             <a
               href={`mailto:${site.contactEmail}`}
-              className="inline-flex h-11 items-center rounded-full border border-line bg-white px-5 text-[14px] font-medium text-ink transition-colors hover:bg-cream"
+              className="group inline-flex items-center text-[15px] font-medium text-white"
             >
               {site.contactEmail}
+              <span className="ml-1 transition-transform duration-200 group-hover:translate-x-1">
+                ›
+              </span>
             </a>
           </div>
-        </div>
+        </Reveal>
       </Container>
     </section>
   );

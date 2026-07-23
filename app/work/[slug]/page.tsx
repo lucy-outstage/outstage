@@ -68,13 +68,13 @@ export default async function CaseStudyPage({
 
             <div className="mt-8 grid gap-10 md:grid-cols-12">
               <div className="md:col-span-8">
-                <div className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent">
+                <div className="text-[13px] font-semibold uppercase tracking-[0.12em] text-mute">
                   {cs.industry}
                 </div>
-                <h1 className="mt-4 text-[40px] font-medium leading-[1.05] tracking-[-0.02em] text-ink md:text-[56px]">
+                <h1 className="mt-4 text-balance text-[48px] font-semibold leading-[1.02] tracking-[-0.03em] text-ink md:text-[72px]">
                   {cs.company}
                 </h1>
-                <p className="mt-6 max-w-2xl text-[17px] leading-relaxed text-graphite md:text-[18px]">
+                <p className="mt-6 max-w-2xl text-[19px] leading-relaxed text-graphite md:text-[21px]">
                   {cs.description}
                 </p>
 
@@ -178,19 +178,19 @@ export default async function CaseStudyPage({
             )}
             {cs.methodology && cs.methodology.length > 0 && (
               <div>
-                <div className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent">
+                <div className="text-[13px] font-semibold uppercase tracking-[0.12em] text-mute">
                   Methodology
                 </div>
-                <h2 className="mt-3 text-[28px] font-medium leading-[1.15] tracking-[-0.01em] text-ink md:text-[36px]">
+                <h2 className="mt-3 text-balance text-[30px] font-semibold leading-[1.12] tracking-[-0.02em] text-ink md:text-[40px]">
                   How we worked.
                 </h2>
-                <ol className="mt-8 space-y-4">
+                <ol className="mt-10 space-y-4">
                   {cs.methodology.map((step, i) => (
                     <li
                       key={i}
-                      className="flex gap-5 rounded-xl border border-line bg-white p-5"
+                      className="lift flex gap-5 rounded-[18px] border border-line bg-white p-6 hover:border-graphite/25"
                     >
-                      <div className="text-[12px] font-medium tabular-nums tracking-[0.14em] text-accent">
+                      <div className="text-[12px] font-semibold tabular-nums tracking-[0.14em] text-mute">
                         {String(i + 1).padStart(2, "0")}
                       </div>
                       <p className="text-[15px] leading-relaxed text-graphite">
@@ -227,10 +227,10 @@ export default async function CaseStudyPage({
           <Container size="wide">
             <div className="flex flex-wrap items-end justify-between gap-6">
               <div className="max-w-xl">
-                <div className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent">
+                <div className="text-[13px] font-semibold uppercase tracking-[0.12em] text-mute">
                   Related work
                 </div>
-                <h2 className="mt-3 text-[28px] font-medium leading-[1.15] tracking-[-0.01em] text-ink md:text-[36px]">
+                <h2 className="mt-3 text-balance text-[30px] font-semibold leading-[1.12] tracking-[-0.02em] text-ink md:text-[40px]">
                   More from the portfolio.
                 </h2>
               </div>
@@ -279,10 +279,10 @@ function BodySection({
 }) {
   return (
     <div>
-      <div className="text-[12px] font-medium uppercase tracking-[0.14em] text-accent">
+      <div className="text-[13px] font-semibold uppercase tracking-[0.12em] text-mute">
         {eyebrow}
       </div>
-      <h2 className="mt-3 text-[24px] font-medium leading-[1.2] tracking-[-0.01em] text-ink md:text-[28px]">
+      <h2 className="mt-3 text-balance text-[26px] font-semibold leading-[1.16] tracking-[-0.02em] text-ink md:text-[32px]">
         {title}
       </h2>
       <p className="mt-5 text-[16px] leading-relaxed text-graphite md:text-[17px]">
